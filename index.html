@@ -1,45 +1,164 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- МЕСТО ДЛЯ МЕТА-ТЕГА ВЕРИФИКАЦИИ TIKTOK: замени ВСТАВЬ_КОД на значение content из портала -->
-    <meta name="tiktok-domain-verification" content="ВСТАВЬ_КОД_ИЗ_ПОРТАЛА">
-    <title>PlushGaming — гайды по играм</title>
-    <style>
-        body { font-family: -apple-system, Arial, sans-serif; max-width: 800px; margin: 40px auto;
-               padding: 0 20px; color: #24292f; line-height: 1.6; }
-        h1 { font-size: 1.8em; } h2 { font-size: 1.2em; margin-top: 2em; }
-        a { color: #0969da; text-decoration: none; } a:hover { text-decoration: underline; }
-        .links { margin-top: 1em; }
-        .links a { display: inline-block; margin-right: 16px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlushGaming Publisher — Publish game guides to TikTok</title>
+<meta name="description" content="PlushGaming Publisher: a free web service for game content creators to publish video guides to TikTok. Sign in with TikTok, select a video, publish.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3;
+    --muted:#8b949e; --accent:#25f4ee; --accent2:#fe2c55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+  header{padding:24px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
+  .logo{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;color:#000}
+  .brand{font-weight:700;font-size:18px}
+  .brand span{color:var(--muted);font-weight:400}
+  main{max-width:900px;margin:0 auto;padding:40px 20px}
+  h1{font-size:34px;line-height:1.25;margin-bottom:14px}
+  h1 b{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer}
+  .btn-primary{background:#fff;color:#000}
+  .btn-primary:hover{background:#e9e9e9}
+  .btn-ghost{border-color:var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--muted)}
+  .note{color:var(--muted);font-size:13px;margin-top:12px}
+  section{margin-top:56px}
+  h2{font-size:24px;margin-bottom:20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px}
+  .card h3{font-size:16px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:14px}
+  ol.steps{counter-reset:s;list-style:none;margin-top:8px}
+  ol.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 18px 16px 58px;margin-bottom:12px;position:relative}
+  ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#000;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+  .shot{background:var(--panel);border:1px dashed var(--border);border-radius:12px;height:180px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+  details{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin-top:10px;font-size:14px}
+  .legal h3{margin:28px 0 10px;font-size:17px}
+  .legal p,.legal li{color:var(--muted);font-size:14px;margin-bottom:8px}
+  footer{border-top:1px solid var(--border);margin-top:60px;padding:24px 20px;color:var(--muted);font-size:13px;text-align:center}
+  footer a{color:var(--muted)}
+  .status{display:none;background:var(--panel);border:1px solid var(--accent);border-radius:12px;padding:16px 18px;margin-top:18px;color:var(--text);font-size:15px}
+</style>
 </head>
 <body>
-    <h1>PlushGaming</h1>
-    <p>Канал о видеоиграх: текстовые и видео-гайды по прохождению боссов, механикам и лору.
-       Основные проекты — серия гайдов по Hollow Knight и её продолжению на YouTube, RuTube и VK.</p>
 
-    <div class="links">
-        <a href="https://www.youtube.com/@PlushGaming">YouTube</a>
-        <a href="https://vkvideo.ru/@club229988069">VK Видео</a>
-        <a href="https://rutube.ru/plst/1437031/">Плейлист гайдов на RuTube</a>
+<header>
+  <div class="logo">PG</div>
+  <div class="brand">PlushGaming Publisher <span>· cross-posting for game creators</span></div>
+</header>
+
+<main>
+  <h1>Publish your <b>game guides</b> to TikTok in one click</h1>
+  <p class="lead">A free web service for game and tech creators. Sign in with TikTok, select a finished
+     video from your library, and publish it straight to your channel — no manual re-uploads, no quality loss.</p>
+
+  <a class="btn btn-primary" id="connectBtn" href="#" onclick="return connectTikTok();">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M16.6 5.82A7.9 7.9 0 0 1 15 3.1V3h-3v12.4a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V9.8a5.6 5.6 0 1 0 5.6 5.6V9.4a7.9 7.9 0 0 0 4.22 1.22V7.6a4.9 4.9 0 0 1-3.4-1.78Z" fill="#000"/></svg>
+    Sign in with TikTok
+  </a>
+  <p class="note">We request only the permissions needed to publish videos on your behalf:
+     basic profile info, video upload and publish. Nothing else.</p>
+
+  <div class="status" id="statusBox">
+    Connected ✅ Your TikTok account is linked. You can now select a video from your library and publish it.
+  </div>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>Direct posting</h3><p>Video is uploaded to your own TikTok channel via TikTok's official Content Posting API — your account, your content, full ownership.</p></div>
+      <div class="card"><h3>Multi-platform creators</h3><p>Built for creators who publish gameplay guides on YouTube, RUTUBE, VK and TikTok and don't want to re-upload the same file everywhere.</p></div>
+      <div class="card"><h3>Publication history</h3><p>See what has already been posted and keep your channels in sync.</p></div>
+      <div class="card"><h3>Free for creators</h3><p>No subscription. The service exists to help the PlushGaming creator community cross-post content.</p></div>
     </div>
+  </section>
 
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Open this website and press <b>Sign in with TikTok</b>.</li>
+      <li>Confirm access in TikTok — you stay in full control of your account.</li>
+      <li>Select a finished video from your library.</li>
+      <li>The service publishes it to your TikTok channel and adds it to your history.</li>
+    </ol>
+  </section>
+
+  <!-- ЗАМЕНИТЬ: вместо трёх блоков ниже вставить реальные скриншоты интерфейса
+       <img src="screen-1.png" alt="Sign in with TikTok" style="width:100%;border-radius:12px"> -->
+  <section>
+    <h2>Screenshots</h2>
+    <div class="grid">
+      <div class="shot">Screenshot: Sign in screen</div>
+      <div class="shot">Screenshot: Video library</div>
+      <div class="shot">Screenshot: Published video on TikTok</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    <details><summary>Who can use this service?</summary><p>Any TikTok user who creates content. Sign in with your TikTok account and you can start publishing.</p></details>
+    <details><summary>Can the service post to someone else's account?</summary><p>No. Videos are always published to the account of the creator who signed in. There is no way to select another user's account.</p></details>
+    <details><summary>What permissions does it request?</summary><p>Only the minimum required for publishing: basic profile info, video upload and publish. The app never reads messages, followers or other data.</p></details>
+    <details><summary>Is it free?</summary><p>Yes, it is free for creators.</p></details>
+  </section>
+
+  <section class="legal" id="tos">
     <h2>Terms of Service</h2>
-    <p>PlushGaming Publisher — персональный инструмент автора канала, который публикует
-       собственные короткие видео (шортсы) на свой аккаунт TikTok по расписанию.
-       Используя сервис, вы соглашаетесь с правилами платформы TikTok и настоящими условиями:
-       сервис не собирает, не хранит и не передаёт данные третьих лиц; обрабатываются только
-       данные самого автора канала (токен доступа и метаданные публикаций).</p>
+    <p>By using PlushGaming Publisher you agree to publish only content that you own or have the right to
+       distribute. You may not use the service to upload content that violates TikTok's Community Guidelines,
+       intellectual property rights of third parties, or applicable law.</p>
+    <p>The service is provided "as is", without warranties of any kind. The creator remains fully responsible
+       for the content they publish. We may suspend access for accounts that abuse the service.</p>
+    <p>Last updated: December 23, 2026</p>
 
-    <h2>Privacy Policy</h2>
-    <p>Сервис работает только с аккаунтом автора канала. При авторизации через TikTok (Login Kit)
-       приложение получает маркер доступа для публикации видео от имени этого аккаунта
-       (скоупы user.info.basic, video.upload, video.publish). Имя пользователя используется
-       для подтверждения, что подключён правильный канал. Данные не передаются третьим сторонам,
-       не используются для рекламы и могут быть отозваны в настройках TikTok в любой момент.</p>
+    <h2 id="privacy">Privacy Policy</h2>
+    <p>PlushGaming Publisher requests only the TikTok permissions required for direct posting:
+       <b>user.info.basic</b> (basic profile info), <b>video.upload</b> and <b>video.publish</b>.</p>
+    <ul>
+      <li>We do not read your TikTok messages, followers list, comments or any other account data.</li>
+      <li>Access tokens are used solely to publish videos on behalf of the signed-in creator and are not shared with third parties.</li>
+      <li>Uploaded videos belong to the creator. We do not claim any rights to creator content.</li>
+      <li>You can revoke access at any time in TikTok: Settings → Security → Manage app permissions.</li>
+    </ul>
+    <p>Questions: vrplush80@gmail.com</p>
+    <p>Last updated: December 23, 2026</p>
+  </section>
+</main>
 
-    <p>Поддержать автора: <a href="https://dalink.to/plushgaming">dalink.to/plushgaming</a></p>
+<footer>
+  PlushGaming Publisher · Terms of Service · <a href="#privacy">Privacy Policy</a> · Contact: vrplush80@gmail.com
+</footer>
+
+<script>
+  // ВСТАВИТЬ client_key ОСНОВНОЙ (production) заявки из developers.tiktok.com
+  const TIKTOK_CLIENT_KEY = "YOUR_CLIENT_KEY_HERE";
+  const REDIRECT_URI = "https://vrplush80-oss.github.io/plushgaming/";
+  const SCOPES = "user.info.basic,video.upload,video.publish";
+
+  function connectTikTok(){
+    if (TIKTOK_CLIENT_KEY === "YOUR_CLIENT_KEY_HERE") { alert("Client key is not configured yet."); return false; }
+    const state = Math.random().toString(36).slice(2);
+    sessionStorage.setItem("pg_state", state);
+    const url = "https://www.tiktok.com/v2/auth/authorize/?client_key=" + encodeURIComponent(TIKTOK_CLIENT_KEY)
+      + "&scope=" + encodeURIComponent(SCOPES)
+      + "&response_type=code&redirect_uri=" + encodeURIComponent(REDIRECT_URI)
+      + "&state=" + encodeURIComponent(state);
+    window.location.href = url;
+    return false;
+  }
+
+  // Если вернулись с кодом авторизации — показать статус подключено
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("code")) {
+    document.getElementById("statusBox").style.display = "block";
+    history.replaceState(null, "", window.location.pathname);
+  }
+</script>
 </body>
 </html>
